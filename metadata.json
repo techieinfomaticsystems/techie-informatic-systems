@@ -1,0 +1,6 @@
+{
+  "name": "Techie Informatic Systems",
+  "description": "Enterprise IT Solutions, Networking, Server, CCTV, Microsoft 365, Firewall & Managed Support",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
